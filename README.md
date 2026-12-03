@@ -25,7 +25,11 @@
 
 **▶️ Full walkthrough** (press play)
 
-⬇️ DELETE THIS LINE AND DRAG THE VIDEO "music-streaming-tableau.mp4" HERE
+
+
+https://github.com/user-attachments/assets/8e8dae23-9ec8-494e-af7d-5606b46f3753
+
+
 
 ---
 
